@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StreeFighterEx3-Decryptor-Multi-Unpacker/StreeFighterEx3-Decryptor-Multi-Unpacker.vcxproj" Id="b9ef094c-b5f6-4b6f-a1ac-7c26e45d9d8d" />
+</Solution>
